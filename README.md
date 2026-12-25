@@ -1,114 +1,23 @@
-<div style="position: relative; background-image: url('https://wallpapers-clan.com/wp-content/uploads/2024/03/dragon-ball-goku-sparks-gif-cover-desktop-wallpaper.gif'); background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
-  
-  <div style="background-color: rgba(0, 0, 0, 0.75); padding: 20px; min-height: 100vh;">
-
-<!-- TODO O SEU CONTEÚDO AQUI -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:9333ea&height=200&section=header&text=Leonardo%20Paffetti&fontSize=40&fontAlignY=35&fontColor=ffffff&animation=fadeIn"/>
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="850">
-</p>
+<h1 align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Leonardo Paffetti, Desenvolvedor Full Stack. Automação, IA e infraestrutura.">
+</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?color=58A6FF&size=35&center=true&vCenter=true&width=1000&lines=Frontend+Developer;React+Developer;Automation+Enthusiast;Infrastructure+Lover"/>
+  <a href="https://paffetti.com"><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/leonardo-paffetti/"><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@leonardopaffetti"><img src="./assets/btn-youtube.svg" width="32%" alt="YouTube"></a>
 </p>
 
----
+Desenvolvo aplicações web de ponta a ponta, da interface ao banco de dados. Minha experiência anterior com suporte de TI me deu uma base prática em infraestrutura, que hoje aplico em sistemas e automações.
 
-## 👋 Sobre mim
+Trabalho como desenvolvedor em home office e estudo **Ciência da Computação na UNIP** (campus Bauru).
 
-Sou estudante de **Ciência da Computação na UNIP (campus Bauru)** apaixonado por tecnologia e desenvolvimento.
+## Tecnologias
 
-Tenho foco principal em **desenvolvimento Frontend moderno**, mas também possuo experiência com **backend, automação, banco de dados e infraestrutura**.
+<img src="./assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, JavaScript, HTML e CSS. Backend: Node.js, PHP, Java e Python. Banco de dados: PostgreSQL, MySQL e Oracle. Infraestrutura: Linux, Bash, PowerShell e Git.">
 
-Gosto de criar **interfaces eficientes, sistemas escaláveis e automações que melhoram a produtividade**.
+## Projeto em destaque
 
----
+<a href="https://github.com/Leonardo-Paffetti/gamevault"><img src="./assets/gamevault.svg" width="100%" alt="GameVault: catálogo de jogos gratuitos integrado à API FreeToGame, com sincronização completa, pesquisa e filtros. Feito com PHP 8, MySQL e JavaScript."></a>
 
-
-# 🌐 Redes Sociais
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/leonardo-paffetti/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/leonardo_paffetti/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Paffetti?tab=repositories&sort=stargazers">
-<img src="https://custom-icon-badges.demolab.com/github/stars/Paffetti?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"/>
-</a>
-
-<a href="https://github.com/Paffetti?tab=followers">
-<img src="https://custom-icon-badges.demolab.com/github/followers/Paffetti?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=seguidores&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-# 🚀 Tecnologias
-
-| 🎨 Frontend | ⚙️ Backend | 🗄️ Banco de Dados |
-|:---:|:---:|:---:|
-| [![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react)](https://skillicons.dev) | [![Backend](https://skillicons.dev/icons?i=nodejs,java,python)](https://skillicons.dev) | [![Banco](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev)<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="48"/> |
-
-<br>
-
-| 🖥️ Infraestrutura / Automação | 🛠️ Ferramentas |
-|:---:|:---:|
-| <img src="https://cdn.simpleicons.org/linux/ffffff" width="48"/><img src="https://cdn.simpleicons.org/gnubash/ffffff" width="48"/><img src="https://img.icons8.com/ios-filled/50/ffffff/powershell.png" width="48"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48"/><img src="https://cdn.simpleicons.org/github/ffffff" width="48"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" width="48"/> |
-
-</div>
-
-
----
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Paffetti&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paffetti&theme=tokyonight&layout=compact&hide_border=true"/>
-</p>
-
-
----
-
-
-
-![Profile views](https://komarev.com/ghpvc/?username=Paffetti)
-![GitHub followers](https://img.shields.io/github/followers/Paffetti)
----
-
-# 💡 Interesses
-
-- Desenvolvimento **Frontend moderno**
-- Interfaces performáticas
-- Automação de processos
-- Infraestrutura e servidores
-- Otimização de sistemas
-
----
-
-## 🚀 Vamos trabalhar juntos?
-
-Sinta-se à vontade para explorar meus projetos no GitHub, conectar-se comigo no LinkedIn ou visitar meu portfólio.
-
-<p align="center">
-  <a href="https://paffetti.com/">
-    <img src="https://img.shields.io/badge/PORTFÓLIO-Acessar-blue?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-Frontend Developer • Automação • Infraestrutura
-</p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=120&section=header"/>
-
-  </div> <!-- Fim da div com overlay escuro -->
-</div> <!-- Fim da div com imagem de fundo -->
-
+[Código-fonte](https://github.com/Leonardo-Paffetti/gamevault) · [Demonstração em vídeo](https://youtu.be/vB5YN39vRlo)
